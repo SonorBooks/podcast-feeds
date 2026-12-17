@@ -12,6 +12,7 @@ Un pódcast con un episodio por obra de `sonorbooks.com/br/`: el mismo audio cor
 | Feeds | `https://br.audiobrary.tech/feeds/feed-NN.xml` (todo en el dominio `br.audiobrary.tech`, R2 con dominio propio; `FEED_PREFIX=feeds`) y copia en Pages `https://sonorbooks.github.io/podcast-feeds/br/feed-NN.xml` (desde `rss/`) |
 | YouTube | Canal AudionariBooks: los 28 volúmenes enviados el 27/11 desde `br.audiobrary.tech/feeds/`, con todos los episodios. Privados hasta que Joan pulse «Publica»; la subida tarda días por el límite diario. No mover `feeds/` |
 | Spotify | Rechaza el alta («hosting domain is not supported») con todos los dominios probados el 26-27/11, también `br.audiobrary.tech`; feeds de control ajenos sí pasan. Pendiente de decisión de Joan |
+| Comprobado el 17/12/2026 (buscando títulos de libros) | Spotify: en línea los programas por tema «Audiolivros grátis · {tema} · NN» del 1 al 107 de 1.129 (Autoajuda 01–61, Biografias 01–22, Ciência e Tecnologia 01–24; unas 10.600 obras), todos del 27/11; del 108 en adelante, ninguno. Los 28 «Vol. NN» no están en Spotify (solo los programas de prueba «teste 1» y «teste 2»). YouTube: ningún episodio público encontrado |
 | Clave de R2 | Token «rss-catalogo-br-servidor»: lectura y escritura solo en ese bucket y solo desde la IP del servidor. Está únicamente en el `.env` del servidor (`chmod 600`). Nunca en Git ni en el chat |
 
 ## Cómo se ejecuta
